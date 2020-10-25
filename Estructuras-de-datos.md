@@ -1,0 +1,1 @@
+Descripción de las estructuras de datos usadas en Monster TECG!
