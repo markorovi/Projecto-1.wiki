@@ -1,1 +1,1 @@
-Welcome to the Projecto-1 wiki!
+Monster TECG! es el primer proyecto de programación en el curso Algoritmos y Estructuras de Datos I, del segundo semestre del plan de estudios de la carrera Ingeniería en Computadores del Instituto Tecnológico de Costa Rica.
