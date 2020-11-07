@@ -1,1 +1,1 @@
-Diagramas de las clases utilizadas en el proyecto Monster TECG!
+![diagrama de clases](https://github.com/markorovi/Projecto-1/blob/main/diagramas/Diagramas%20proyecto%201%20datos%201.png?raw=true)Diagramas de las clases utilizadas en el proyecto Monster TECG!
