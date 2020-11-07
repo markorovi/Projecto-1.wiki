@@ -1,1 +1,1 @@
-Diagramas de arquitectura usados en el proyecto Monster TECG!
+![diagrama de arquitectura](https://github.com/markorovi/Projecto-1/blob/main/diagramas/diagrama%20arquitectura.png?raw=true)Diagramas de arquitectura usados en el proyecto Monster TECG!
