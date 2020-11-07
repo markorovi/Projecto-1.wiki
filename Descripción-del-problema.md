@@ -1,0 +1,5 @@
+Monster TECG! es el primer proyecto de programación en el curso Algoritmos y Estructuras de Datos I, del segundo semestre del plan de estudios de la carrera Ingeniería en Computadores del Instituto Tecnológico de Costa Rica.
+
+Este proyecto consiste en la elaboración de un juego de cartas entre 2 jugadores, donde estos cuentan con una cierta cantidad de vida y la idea es que con las cartas poco a poco se vaya reduciendo la vida del oponente. Existen esbirros que son cartas que hacen daño, hechizos que son cartas que tienen un efecto inmediato y los secretos que son cartas que cuando se juegan quedan esperando un evento para activar su efecto.
+
+La comunicación entre las aplicaciones se debió de realizar por medio de sockets, en donde los datos que se enviaban eran empaquetados y desempaquetaod mediante JACKSON. Además, las características de las cartas debían de estar previamente definidas en un archivo de extensión json.
