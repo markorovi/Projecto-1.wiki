@@ -12,7 +12,6 @@ Se utilizó jackson para la codificación y decodificación de los mensajes de t
 
 
 
-***
 
 ### Declaraciones de cartas.
 
@@ -34,7 +33,6 @@ Se utilizó jackson para la codificación y decodificación de los mensajes de t
 > Los secretos tienen id desde 0 hasta 9.
 
 
-***
 
 ### Actualización de vida.
 
@@ -42,7 +40,6 @@ Se utilizó jackson para la codificación y decodificación de los mensajes de t
 > `"vida": 1000` (valor representativo)
 
 
-***
 
 ### Actualización de maná.
 
@@ -51,7 +48,6 @@ Se utilizó jackson para la codificación y decodificación de los mensajes de t
 
 
 
-***
 
 ### Informe de abandono.
 
@@ -61,7 +57,6 @@ Se utilizó jackson para la codificación y decodificación de los mensajes de t
 > `"saltar": false`
 
 
-***
 
 ### Otros objetos no obligatorios
 
