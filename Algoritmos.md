@@ -14,7 +14,7 @@ informe de abandono
 
 
 --------------------------------------------------------------------------------
-                        Declaracaiones de cartas.
+                                         ### Declaracaiones de cartas.
 
 Las posibles son las siguientes:
 "carta seleccionada": "esbirros"
@@ -34,21 +34,21 @@ Los hechizos tienen id desde 0 hasta 9.
 Los secretos tienen id desde 0 hasta 9.
 
 --------------------------------------------------------------------------------
-                        Actualización de vida.
+                                         ### Actualización de vida.
 
 Se debe incluir la vida actual del jugador:
 "vida": 1000 (valor representativo)
 
 
 --------------------------------------------------------------------------------
-                        Actualización de maná.
+                                         ### Actualización de maná.
 
 Se debe incluir el maná actual del jugador:
 "maná": 200 (valor representativo)
 
 
 --------------------------------------------------------------------------------
-                        Informe de abandono.
+                                         ### Informe de abandono.
 
 Si el jugador salta su turno, se debe informar así:
 "saltar": true
@@ -56,7 +56,7 @@ caso contrario si desea continuar
 "saltar": false
 
 --------------------------------------------------------------------------------
-                        Otros objetos no obligatorios
+                                         ### Otros objetos no obligatorios
 
 "mensaje": "mensaje" (valor representantivo)
 no es necesario, sirve para especificar el afitrión al inicio de la partida.
