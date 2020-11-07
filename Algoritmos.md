@@ -1,14 +1,14 @@
 # Comunicación
-> Para la comunicación entre los clientes, se implementó una solución con sockets y un decodificador.
-> Se utilizó jackson para la codificación y decodificación de los mensajes de texto enviados mediante el socket para encapsularlos en formato JSON. El receptor convierte el String en JsonNode para realizar llamadas a este nodo y obtener información sobre las jugadas o partidas.
+Para la comunicación entre los clientes, se implementó una solución con sockets y un decodificador.
+Se utilizó jackson para la codificación y decodificación de los mensajes de texto enviados mediante el socket para encapsularlos en formato JSON. El receptor convierte el String en JsonNode para realizar llamadas a este nodo y obtener información sobre las jugadas o partidas.
 
 ## Formato de envío de mensajes a través de JSON.
 
-Un mensaje puede contener lo siguiente:
-declaración de carta
-actualización de vida
-actualización de maná
-informe de abandono
+> Un mensaje puede contener lo siguiente:
+> declaración de carta
+> actualización de vida
+> actualización de maná
+> informe de abandono
 
 
 
