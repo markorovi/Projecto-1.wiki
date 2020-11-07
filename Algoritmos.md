@@ -1,10 +1,8 @@
-## Comunicación
+# Comunicación
 > Para la comunicación entre los clientes, se implementó una solución con sockets y un decodificador.
 > Se utilizó jackson para la codificación y decodificación de los mensajes de texto enviados mediante el socket para encapsularlos en formato JSON. El receptor convierte el String en JsonNode para realizar llamadas a este nodo y obtener información sobre las jugadas o partidas.
 
-### Protocolo
-
-Formato de envío de mensajes a través de JSON.
+## Formato de envío de mensajes a través de JSON.
 
 Un mensaje puede contener lo siguiente:
 declaración de carta
@@ -13,8 +11,10 @@ actualización de maná
 informe de abandono
 
 
---------------------------------------------------------------------------------
-                                         ### Declaraciones de cartas.
+
+***
+
+### Declaraciones de cartas.
 
 Las posibles son las siguientes:
 `"carta seleccionada": "esbirros"`
@@ -33,30 +33,37 @@ Los esbirros tienen id desde 0 hasta 19.
 Los hechizos tienen id desde 0 hasta 9.
 Los secretos tienen id desde 0 hasta 9.
 
---------------------------------------------------------------------------------
-                                         ### Actualización de vida.
+
+***
+
+### Actualización de vida.
 
 Se debe incluir la vida actual del jugador:
 `"vida": 1000` (valor representativo)
 
 
---------------------------------------------------------------------------------
-                                         ### Actualización de maná.
+***
+
+### Actualización de maná.
 
 Se debe incluir el maná actual del jugador:
 `"maná": 200` (valor representativo)
 
 
---------------------------------------------------------------------------------
-                                         ### Informe de abandono.
+
+***
+
+### Informe de abandono.
 
 Si el jugador salta su turno, se debe informar así:
 `"saltar": true`
 caso contrario si desea continuar
 `"saltar": false`
 
---------------------------------------------------------------------------------
-                                         ### Otros objetos no obligatorios
+
+***
+
+### Otros objetos no obligatorios
 
 `"mensaje": "mensaje"` (valor representantivo)
 no es necesario, sirve para especificar el afitrión al inicio de la partida.
